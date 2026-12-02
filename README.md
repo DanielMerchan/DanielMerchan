@@ -18,6 +18,12 @@
 - Working with low-level programming, hardware constraints, and Assembly
 - Interested in reverse engineering, console internals, and retro-game dev tooling
 
+# 🕹️ Retro Console Games
+All my homebrew projects, grouped by console, are indexed in [retro-games](https://github.com/DanielMerchan/retro-games):
+- **Sega Master System**: [sms-gridrider](https://github.com/DanielMerchan/sms-gridrider), [sms-pacman](https://github.com/DanielMerchan/sms-pacman)
+- **Sega Saturn**: [saturn-sgl-tutorial](https://github.com/DanielMerchan/sega-saturn-sgl-tutorial)
+- **NES**: [nes-hello-world](https://github.com/DanielMerchan/nes-hello-world)
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/danielmerchangarcia) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dmerchang) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/raxephone) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/dmerchang) 
 
