@@ -53,22 +53,23 @@ In my spare time, I develop homebrew games and experiments for classic hardware,
 
 | Project | Platform | About |
 | --- | --- | --- |
+| Nightwreck | Sega Saturn | Original car-combat racing game: twenty armed cars, eight places by night and by day, a championship; 30 frames a second on a real console. In development; private repository. |
 | [Gridrider](https://github.com/DanielMerchan/sms-gridrider) | Sega Master System | Original isometric trail game inspired by *Zona 0*, with an eight-level campaign and two-player mode. |
 | [Pac-Man homebrew](https://github.com/DanielMerchan/sms-pacman) | Sega Master System | Learning project covering sprites, tilemaps, VRAM, gameplay logic, and the devkitSMS toolchain. |
 | [SGL tutorial examples](https://github.com/DanielMerchan/sega-saturn-sgl-tutorial) | Sega Saturn | Graphics-library examples and build tooling for Saturn development. |
 | [NES Hello World](https://github.com/DanielMerchan/nes-hello-world) | NES | Small experiments with 8-bit homebrew development. |
 
-**Explore all projects:** [retro-games — homebrew project index](https://github.com/DanielMerchan/retro-games)
+**Explore all projects:** [retro-games — homebrew project index](https://github.com/DanielMerchan/retro-games) · **Downloads:** [RetroCodeCats on itch.io](https://retrocodecats.itch.io/) · **Videos:** [YouTube](https://www.youtube.com/@retrocodecats)
 
 ## 🔧 RetroCats — Hobbies, Hardware & Homebrew
 
 When I'm not designing software systems, I'm either writing games for old consoles or attempting to bring the consoles themselves back to life.
 
-- 🎮 **[RetroCodeCats](https://www.instagram.com/retrocodecats/)** — retro game development, homebrew projects, and experiments.
+- 🎮 **[RetroCodeCats](https://www.instagram.com/retrocodecats/)** — retro game development, homebrew projects, and experiments. Games on [itch.io](https://retrocodecats.itch.io/), videos on [YouTube](https://www.youtube.com/@retrocodecats).
 - 🔧 **[RetroRepairCats](https://www.instagram.com/retrorepaircats/)** — console repair, soldering, troubleshooting, and restoration.
 - 🐈‍⬛ **Ivy & Picasso** — graphics and audio management, with a questionable approach to quality assurance.
 
-**Both channels and other links:** [RetroCats Universe](https://linktr.ee/retrocatsuniverse)
+**All channels and other links:** [RetroCats Universe](https://linktr.ee/retrocatsuniverse)
 
 ## 🌐 Connect
 
@@ -76,6 +77,8 @@ When I'm not designing software systems, I'm either writing games for old consol
 [![Instagram](https://img.shields.io/badge/Personal%20Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dmerchang)
 [![RetroCodeCats](https://img.shields.io/badge/RetroCodeCats-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/retrocodecats)
 [![RetroRepairCats](https://img.shields.io/badge/RetroRepairCats-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/retrorepaircats)
+[![itch.io](https://img.shields.io/badge/itch.io-RetroCodeCats-%23FA5C5C.svg?logo=itchdotio&logoColor=white)](https://retrocodecats.itch.io/)
+[![YouTube](https://img.shields.io/badge/YouTube-RetroCodeCats-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@retrocodecats)
 [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/raxephone)
 [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/dmerchang)
 [![RetroCats Universe](https://img.shields.io/badge/RetroCats-Universe-8A2BE2?style=flat&logo=linktree&logoColor=white)](https://linktr.ee/retrocatsuniverse)
