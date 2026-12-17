@@ -54,7 +54,7 @@ In my spare time, I develop homebrew games and experiments for classic hardware,
 | Project | Platform | About |
 | --- | --- | --- |
 | Nightwreck | Sega Saturn | Original car-combat racing game: twenty armed cars, eight places by night and by day, a championship; 30 frames a second on a real console. In development; private repository. |
-| [Gridrider](https://github.com/DanielMerchan/sms-gridrider) | Sega Master System | Original isometric trail game inspired by *Zona 0*, with an eight-level campaign and two-player mode. |
+| [Gridrider](https://github.com/DanielMerchan/sms-gridrider) | Sega Master System | Original isometric trail game: a twelve-level campaign against five kinds of rival, and versus for two players or against the CPU. Version 1.0. |
 | [Pac-Man homebrew](https://github.com/DanielMerchan/sms-pacman) | Sega Master System | Learning project covering sprites, tilemaps, VRAM, gameplay logic, and the devkitSMS toolchain. |
 | [SGL tutorial examples](https://github.com/DanielMerchan/sega-saturn-sgl-tutorial) | Sega Saturn | Graphics-library examples and build tooling for Saturn development. |
 | [NES Hello World](https://github.com/DanielMerchan/nes-hello-world) | NES | Small experiments with 8-bit homebrew development. |
